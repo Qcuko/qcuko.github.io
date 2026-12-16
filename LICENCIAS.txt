@@ -1,0 +1,46 @@
+LICENCIAS Y CRÉDITOS · Oído relativo v36
+(Resumen informativo que he elaborado a partir de los textos oficiales de cada proyecto. No es asesoramiento legal.)
+
+1. LA APLICACIÓN (index.html, sw.js, manifest.webmanifest, iconos)
+   El código de la aplicación es tuyo: tú decides con qué licencia publicarlo.
+   Si publicas el sitio, mantén los créditos de este archivo (también aparecen dentro de la app, en Ajustes).
+
+2. MOTOR DE IA: ONNX Runtime Web 1.16.3 (carpeta ort/)
+   Licencia MIT, Copyright (c) Microsoft Corporation.
+   Texto de la licencia: ort/LICENSE-onnxruntime-MIT.txt
+   Avisos de componentes de terceros que lleva ese paquete: ort/ThirdPartyNotices-onnxruntime.txt
+
+3. MODELO DE IA PARA SEPARAR LA VOZ: UVR-MDX-NET Voc_FT
+   Origen: proyecto Ultimate Vocal Remover (UVR) · https://github.com/Anjok07/ultimatevocalremovergui
+   Archivo distribuido en: https://github.com/TRvlvr/model_repo
+   La arquitectura MDX-Net es de KUIELab y Woosung Choi (licencia MIT, solo el código).
+   >>> LICENCIA DE ESTE MODELO: NO ESTÁ INDICADA. <<<
+   - El README de UVR dice que su licencia MIT cubre solo su código y que cada modelo conserva la licencia que fijen
+     sus autores; pide comprobarla y dar crédito. También pide a quien use sus modelos que dé crédito a UVR y a sus
+     desarrolladores.
+   - En los datos de UVR este modelo aparece solo como nombre de archivo, sin campo de licencia, y el repositorio donde
+     se distribuye no incluye una licencia por archivo.
+   - ESTE PAQUETE SÍ INCLUYE EL MODELO (carpeta ia/). Si no estás seguro de poder redistribuirlo, borra esa carpeta: la app te pide el archivo .onnx una vez y lo guarda en tu dispositivo
+     (no se sube a ningún sitio). Descarga oficial:
+     https://github.com/TRvlvr/model_repo/releases/download/all_public_uvr_models/UVR-MDX-NET-Voc_FT.onnx
+   - Si decides incluirlo tú en tu sitio público, estarás redistribuyéndolo: hazlo solo si has confirmado que puedes.
+   - UVR no autoriza usar su nombre ni su logotipo para tu propia app o web. Aquí solo se cita como crédito.
+
+4. VOZ CANTADA DEL MODO PIANO (incrustada en index.html)
+   «Voice Oohs» del soundfont Musyng Kite, licencia Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0),
+   obtenida a través de https://github.com/gleitz/midi-js-soundfonts
+   Las 31 notas del archivo son una adaptación (recortadas, con el volumen igualado): siguen bajo CC BY-SA 3.0
+   (hay que dar crédito y compartir esas muestras con la misma licencia).
+
+5. GUITARRA ACÚSTICA (incrustada en index.html)
+   - Muestras de tonejs-instruments (Nicholaus P. Brosowsky). El código de ese repositorio es MIT, pero sus MUESTRAS
+     se publican bajo Creative Commons Attribution 3.0 (CC BY 3.0): hay que dar crédito. https://github.com/nbrosowsky/tonejs-instruments
+   - Martin HD28 (notas agudas): licencia CC0 (dominio público), banco Discord SFZ GM, según el archivo original.
+
+6. ELEMENTOS DE LOS QUE NO CONOZCO LA LICENCIA (vinieron en tu archivo original)
+   - Las palabras habladas del modo «Sin manos» (do, re, mi…): el archivo no indica de dónde salen.
+   - El vídeo mínimo que mantiene la pantalla encendida.
+   Confirma tú que tienes derecho a publicarlos. Si tienes dudas, dímelo y los sustituyo por la voz del navegador.
+
+7. TUS CANCIONES, LETRAS Y MELODÍAS
+   Se procesan en tu dispositivo y no se suben a ningún servidor. Usa solo música que tengas derecho a usar.
