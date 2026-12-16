@@ -1,11 +1,11 @@
 {
- "name": "Oído relativo",
- "short_name": "Oído",
+ "name": "Musical Ear",
+ "short_name": "Musical Ear",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
- "background_color": "#f6f1ea",
- "theme_color": "#b4482f",
+ "background_color": "#000000",
+ "theme_color": "#000000",
  "lang": "es",
  "icons": [
   {
