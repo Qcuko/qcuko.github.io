@@ -1,0 +1,7 @@
+AVISO SOBRE EL MODELO (carpeta ia/)
+Modelo UVR-MDX-NET Voc_FT, del proyecto Ultimate Vocal Remover (UVR), troceado en 4 partes (juntas dan el .onnx original).
+Origen: https://github.com/TRvlvr/model_repo/releases/download/all_public_uvr_models/UVR-MDX-NET-Voc_FT.onnx
+Créditos: Ultimate Vocal Remover y sus desarrolladores (https://github.com/Anjok07/ultimatevocalremovergui); arquitectura MDX-Net de KUIELab (MIT).
+Licencia: NO está indicada para este modelo. El README de UVR dice que su licencia MIT cubre solo su código y que cada modelo conserva
+la licencia fijada por sus autores. Antes de dejar este sitio público confirma que puedes redistribuirlo; si no, borra esta carpeta ia/:
+la app pedirá el archivo .onnx a cada usuario y lo guardará en su dispositivo.
